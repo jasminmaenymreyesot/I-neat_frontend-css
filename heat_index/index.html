@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I-neat | Home</title>
+  <style>
+    /* Navigation */
+    header.nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.8);
+      border-bottom: 1px solid #F3F4F6;
+      padding: 16px 24px;
+    }
+    .brand h1 {
+      font-family: 'Inter', sans-serif;
+      font-size: 20px;
+      margin: 0;
+      color: #0A0A0A;
+    }
+    .brand p {
+      font-size: 12px;
+      color: #6A7282;
+      margin: 0;
+    }
+    nav.menu a {
+      margin: 0 12px;
+      font-size: 16px;
+      color: #4A5565;
+      text-decoration: none;
+    }
+    nav.menu a.active {
+      color: #0092B8;
+    }
+
+    /* Homepage */
+    main.homepage {
+      background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 50%, #EFF6FF 100%);
+      padding: 40px;
+      text-align: center;
+    }
+    main.homepage h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #0A0A0A;
+    }
+    main.homepage p {
+      font-size: 20px;
+      color: #4A5565;
+      margin-bottom: 40px;
+    }
+
+    /* Heat Meter */
+    .heatmeter {
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(239, 68, 68, 0.08);
+      border-radius: 24px;
+      width: 300px;
+    }
+    .heatmeter h3 {
+      font-size: 48px;
+      color: #EF4444;
+      margin: 0;
+    }
+    .heatmeter .status {
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #4A5565;
+      margin: 0;
+    }
+
+    /* Insights Cards */
+    .insights {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 200px;
+    }
+    .card h4 {
+      font-size: 30px;
+      margin: 0;
+      color: #0A0A0A;
+    }
+    .card p {
+      font-size: 14px;
+      color: #4A5565;
+      margin: 8px 0 0;
+    }
+
+    /* Call to Action Button */
+    .cta {
+      margin-top: 40px;
+      padding: 12px 24px;
+      background: #00B8DB;
+      color: #fff;
+      border: none;
+      border-radius: 16px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .cta:hover {
+      background: #2B7FFF;
+    }
+
+    /* Footer */
+    footer {
+      background: #F9FAFB;
+      border-top: 1px solid #F3F4F6;
+      padding: 40px;
+      text-align: center;
+    }
+    footer p {
+      margin: 8px 0;
+      font-size: 14px;
+      color: #6A7282;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="brand">
+      <h1>I-neat</h1>
+      <p>Stay Cool, Stay Safe</p>
+    </div>
+    <nav class="menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="features.html">Features</a>
+      <a href="coolzones.html">Cool Zones</a>
+      <a href="heatsync.html">Heat-Sync</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <!-- Homepage -->
+  <main class="homepage">
+    <h2>Your Personal Heat Bodyguard</h2>
+    <p>Because a bad day at the office shouldn't end in an Emergency Room</p>
+
+    <!-- Heat Meter -->
+    <section class="heatmeter">
+      <h3>38°C</h3>
+      <p class="status">Danger</p>
+    </section>
+
+    <!-- Insights Cards -->
+    <section class="insights">
+      <div class="card">
+        <h4>42°C</h4>
+        <p>Today's Peak at 2:00 PM</p>
+      </div>
+      <div class="card">
+        <h4>3.2L</h4>
+        <p>Water Needed for Today</p>
+      </div>
+      <div class="card">
+        <h4>45min</h4>
+        <p>Safe Sun Time remaining</p>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <button class="cta" onclick="alert('Stay hydrated!')">Explore Features</button>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Stay Cool, Stay Safe</p>
+    <p>Turning the heat into data you can act on</p>
+  </footer>
+</body>
+</html>

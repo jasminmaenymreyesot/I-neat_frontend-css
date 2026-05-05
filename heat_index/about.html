@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I-neat | About</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 50%, #EFF6FF 100%);
+    }
+
+    /* Navigation */
+    header {
+      background: rgba(255, 255, 255, 0.8);
+      border-bottom: 1px solid #F3F4F6;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 20px;
+      margin: 0;
+      color: #0A0A0A;
+    }
+    nav a {
+      margin: 0 12px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #4A5565;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #0092B8;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #00B8DB 0%, #155DFC 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 40px;
+      border-radius: 24px;
+      margin: 40px auto;
+      max-width: 1088px;
+    }
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 20px;
+      line-height: 32px;
+      max-width: 768px;
+      margin: 0 auto 20px;
+    }
+
+    /* Problem & Solution Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      max-width: 1088px;
+      margin: 40px auto;
+    }
+    .card {
+      background: #fff;
+      border-radius: 24px;
+      box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+      padding: 32px;
+    }
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      color: #0A0A0A;
+    }
+    .card p {
+      font-size: 16px;
+      color: #4A5565;
+      line-height: 26px;
+    }
+
+    /* Who We Help */
+    .who-we-help {
+      background: #fff;
+      border-radius: 24px;
+      box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+      max-width: 1088px;
+      margin: 60px auto;
+      padding: 32px;
+    }
+    .who-we-help h3 {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 24px;
+      color: #0A0A0A;
+    }
+    .audiences {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .audience {
+      background: #ECFEFF;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+    }
+    .audience:nth-child(2) { background: #EFF6FF; }
+    .audience:nth-child(3) { background: #F0FDFA; }
+    .audience:nth-child(4) { background: #ECFEFF; }
+    .audience span {
+      font-size: 36px;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .audience h4 {
+      font-size: 16px;
+      margin: 8px 0;
+      color: #0A0A0A;
+    }
+    .audience p {
+      font-size: 14px;
+      color: #4A5565;
+    }
+
+    /* SDG Cards */
+    .sdg {
+      display: flex;
+      gap: 24px;
+      max-width: 1088px;
+      margin: 40px auto;
+    }
+    .sdg-card {
+      flex: 1;
+      background: #fff;
+      border-radius: 24px;
+      box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+      padding: 24px;
+      text-align: center;
+    }
+    .sdg-card h4 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #0A0A0A;
+    }
+    .sdg-card p {
+      font-size: 14px;
+      color: #4A5565;
+    }
+
+    /* Why This Matters Banner */
+    .why-matters {
+      background: linear-gradient(90deg, #00B8DB 0%, #2B7FFF 100%);
+      border-radius: 24px;
+      max-width: 1088px;
+      margin: 60px auto;
+      padding: 40px;
+      text-align: center;
+      color: #fff;
+    }
+    .why-matters h3 {
+      font-size: 18px;
+      margin-bottom: 16px;
+    }
+    .why-matters p {
+      font-size: 18px;
+      line-height: 28px;
+      max-width: 768px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    footer {
+      background: #F9FAFB;
+      border-top: 0.8px solid #F3F4F6;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer p {
+      margin: 8px 0;
+      font-size: 14px;
+      color: #6A7282;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About | I-neat</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">Safety Tips</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <div class="hero">
+      <h2>Our Mission</h2>
+      <p>I-neat bridges the gap between ‘knowing it’s hot’ and ‘knowing how to survive it’ by turning raw weather data into life-saving daily habits.</p>
+      <p>Because in a world where 40°C is becoming the "new normal", staying cool isn't just about comfort — it's about public health resilience.</p>
+    </div>
+
+    <!-- Problem & Solution Cards -->
+    <div class="cards">
+      <div class="card">
+        <h3>The Problem</h3>
+        <p>While the sun is a constant, our tolerance isn't. Heat waves are becoming more frequent and dangerous.</p>
+      </div>
+      <div class="card">
+        <h3>Our Solution</h3>
+        <p>I-neat isn't just a thermometer; it's a personal heat bodyguard that translates data into actionable safety tips.</p>
+      </div>
+    </div>
+
+    <!-- Who We Help -->
+    <div class="who-we-help">
+      <h3>Who We Help</h3>
+      <div class="audiences">
+        <div class="audience">
+          <span>🚶</span>
+          <h4>Commuters</h4>
+          <p>Daily warriors navigating the city under extreme heat.</p>
+        </div>
+        <div class="audience">
+          <span>🎓</span>
+          <h4>Students</h4>
+          <p>Young people crossing concrete campuses that act like heat traps.</p>
+        </div>
+        <div class="audience">
+          <span>🏃</span>
+          <h4>Athletes</h4>
+          <p>Weekend warriors and fitness enthusiasts training outdoors.</p>
+        </div>
+        <div class="audience">
+          <span>👴</span>
+          <h4>Elderly</h4>
+          <p>Seniors who may not realize critical heat thresholds.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SDG Cards -->
+    <div class="sdg">
+      <div class="sdg-card">
+        <h4>SDG 3: Good Health & Well-being</h4>
+        <p>Directly reducing the number of heat-induced hospitalizations.</p>
+      </div>
+      <div class="sdg-card">
+        <h4>SDG 13: Climate Action</h4>
+        <p>Helping local communities adapt to the immediate and long-term effects of climate change.</p>
+      </div>
+    </div>
+
+    <!-- Why This Matters Banner -->
+    <div class="why-m
